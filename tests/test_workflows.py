@@ -1,3 +1,5 @@
+"""Check the repository's GitHub Actions workflow definitions."""
+
 import re
 import sys
 from pathlib import Path
